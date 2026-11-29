@@ -104,7 +104,7 @@ Walks you through:
 
 1. **Generating an eToro API key.** Settings, Trading, API Key Management. Set the permission to `Read` only. Copy both keys immediately; eToro shows the user-key only once.
 2. **Pasting both keys.** Public Key and User Key.
-3. **Choosing where to store them.** `~/.etoro-tui/.env` file (chmod 600), system keyring, or a printout of `export` lines for your shell profile.
+3. **Choosing where to store them.** `~/.etoro-tui/.env` file (chmod 600), system keyring, or `export` lines for your shell profile, with placeholders where your keys go.
 4. **Optionally seeding `~/.etoro-tui/config.toml`** from the documented template at [`docs/config.example.toml`](docs/config.example.toml).
 
 If credentials already exist, the wizard offers to either keep them (and only change where they are stored) or rotate them.

@@ -194,7 +194,7 @@ def run_setup() -> int:
         print("  B.  System keyring  (NOT AVAILABLE — install with:")
         print("                       `pipx inject etoro-tui keyring` or")
         print("                       `pip install etoro-tui[keyring]`)")
-    print("  C.  Just print export commands. You set the env vars yourself.")
+    print("  C.  Just show the export commands. You fill in the keys yourself.")
     print()
     options = ["a", "c"]
     if config.keyring_available():
@@ -223,9 +223,10 @@ def run_setup() -> int:
             print("  ✓ Saved to system keyring (service: etoro-public-key /")
             print("    etoro-user-key, account: etoro-api)")
     else:  # choice == "c"
-        print("  Add to your shell profile (~/.zshrc or ~/.bashrc):")
-        print(f'    export ETORO_PUBLIC_KEY="{pk}"')
-        print(f'    export ETORO_USER_KEY="{uk}"')
+        # Placeholders, never the keys: terminal scrollback and logs keep what is printed.
+        print("  Add to your shell profile (~/.zshrc or ~/.bashrc), with your own keys:")
+        print('    export ETORO_PUBLIC_KEY="<your public key>"')
+        print('    export ETORO_USER_KEY="<your user key>"')
         print("  Then `source ~/.zshrc` (or open a new shell).")
     print()
 
