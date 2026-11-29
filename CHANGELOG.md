@@ -7,6 +7,11 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Security
+
+- `etoro-tui setup` no longer prints your API keys. The "show the export
+  commands" option now shows placeholders for you to fill in.
+
 ## [0.4.0] — 2026-05-11
 
 ### Added
