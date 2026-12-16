@@ -5,7 +5,7 @@
 **etoro-tui is a personal portfolio dashboard.** Single-user, runs locally on your machine, talks to the eToro Public API over HTTPS. It is **not** a security-audited product.
 
 The eToro Public API endpoints used are **read-only**. Paths are relative to
-the base URL `https://www.etoro.com/api/public`:
+the base URL `https://public-api.etoro.com/api`:
 
 - `GET /v1/trading/info/portfolio`
 - `GET /v1/market-data/instruments/rates`

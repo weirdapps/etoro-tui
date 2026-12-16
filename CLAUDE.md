@@ -74,7 +74,7 @@ tests/
 
 ## eToro API
 
-Canonical domain: `https://www.etoro.com/api/public/v1`
+Canonical domain: `https://public-api.etoro.com/api/v1`
 `config.ETORO_BASE_URL` stops at `/api/public`, so client paths must start with `/v1/`, not `/api/v1/` (a doubled `/api/` prefix 404s).
 Auth: X-API-KEY + X-USER-KEY (regular, not PERSONAL) + X-REQUEST-ID (UUID) + User-Agent (eToro returns 403 without a browser-like UA)
 WebSocket: `wss://ws.etoro.com/ws`, TEXT frames only, `apiKey` = public key / `userKey` = user key. See `docs/etoro-websocket-actual.md`.
