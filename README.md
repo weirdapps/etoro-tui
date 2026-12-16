@@ -193,9 +193,9 @@ list = [
 | Source | What it provides | Refresh cadence |
 |---|---|---|
 | `wss://ws.etoro.com/ws` | Streaming price ticks per position | live (WebSocket) |
-| `https://www.etoro.com/api/public/v1/trading/info/portfolio` | Open positions and cash balance | 30 s (10 min off-hours) |
-| `https://www.etoro.com/api/public/v1/market-data/instruments/rates` | Last / bid / ask and FX rates (REST fallback when WS is not connected) | 30 s (10 min off-hours) |
-| `https://www.etoro.com/api/public/v1/market-data/instruments` | Resolves `instrumentID` to ticker symbol for positions missing from census | on demand |
+| `https://public-api.etoro.com/api/v1/trading/info/portfolio` | Open positions and cash balance | 30 s (10 min off-hours) |
+| `https://public-api.etoro.com/api/v1/market-data/instruments/rates` | Last / bid / ask and FX rates (REST fallback when WS is not connected) | 30 s (10 min off-hours) |
+| `https://public-api.etoro.com/api/v1/market-data/instruments` | Resolves `instrumentID` to ticker symbol for positions missing from census | on demand |
 | [`weirdapps/etorotrade`](https://github.com/weirdapps/etorotrade) `etoro.csv` | Analyst signals, P/E, upside, buy%, 3-month buy-% change | daily (~22:00 UTC) |
 | [`weirdapps/etoro_census`](https://github.com/weirdapps/etoro_census) `etoro-data-*.json` | Popular-investor holding rate (share of the top-100 most-copied PIs), fallback price and previous close | daily |
 | Yahoo Finance via `yfinance` | Header index quotes; per-position previous close for Δday | 2 min TTL for indices, 30 min TTL for previous closes |

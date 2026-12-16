@@ -19,7 +19,7 @@ from typing import Any, Literal
 
 # ---- baked-in defaults ----
 
-ETORO_BASE_URL = "https://www.etoro.com/api/public"
+ETORO_BASE_URL = "https://public-api.etoro.com/api"
 WS_URL = "wss://ws.etoro.com/ws"
 WS_ENABLED = True  # [websocket].enabled — false forces the pure-REST price path
 
